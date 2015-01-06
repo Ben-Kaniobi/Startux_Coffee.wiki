@@ -1,5 +1,15 @@
 # Beaglebone black LED example
 
+## BFH-Cape pins
+
+    LED_1 :  61          BTN_1 :  49
+    LED_2 :  44          BTN_2 : 112
+    LED_3 :  68          BTN_3 :  51
+    LED_4 :  67          BTN_4 :   7
+
+
+## Example
+
 ```cpp
 ofstream fd;
 
