@@ -11,6 +11,11 @@
 ## Example
 
 ```cpp
+#include <iostream>
+#include <fstream>
+using namespace std;
+```
+```cpp
 ofstream fd;
 
 fd.open("/sys/class/gpio/export");
